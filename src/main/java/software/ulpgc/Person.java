@@ -1,6 +1,7 @@
 package software.ulpgc;
 
 import java.time.LocalDate;
+import java.time.Period;
 
 public class Person {
 
@@ -14,19 +15,15 @@ public class Person {
         this.birthDate = birthDate;
     }
 
-    public String name() {
+    public String getName() {
         return name;
     }
 
-    public LocalDate birthDate() {
+    public LocalDate getBirthDate() {
         return birthDate;
     }
 
     public int age() {
-        return toYears(LocalDate.now().toEpochDay() - birthDate.toEpochDay());
-    }
-
-    public int toYears(long days) {
-        return (int) (days / DAYS_PER_YEAR);
+        return Period.between(birthDate, LocalDate.now()).getYears();
     }
 }

@@ -4,8 +4,8 @@ import java.time.LocalDate;
 
 public class Main {
     public static void main(String[] args) {
-        Person person = new Person("Juan", LocalDate.of(1980, 3, 20));
+        Person person = new Person("Romina", LocalDate.of(2006, 9, 28));
 
-        System.out.println("La edad de " + person.getName() + " es " + person.age());
+        System.out.println(person.name() + " tiene " + person.age() + " años");
     }
 }

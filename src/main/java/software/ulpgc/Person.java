@@ -14,6 +14,14 @@ public class Person {
         this.birthDate = birthDate;
     }
 
+    public String name() {
+        return name;
+    }
+
+    public LocalDate birthDate() {
+        return birthDate;
+    }
+
     public int age() {
         return toYears(LocalDate.now().toEpochDay() - birthDate.toEpochDay());
     }

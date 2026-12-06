@@ -4,7 +4,7 @@ Ingeniería de Software 2 · Escuela de Ingeniería Informática (ULPGC)
 
 ## Vídeo explicativo
 
-**Vídeo (máx. 7 min):** [https://youtu.be/drymiFqi5Gs](https://youtu.be/drymiFqi5Gs)
+**Vídeo** [https://youtu.be/drymiFqi5Gs](https://youtu.be/drymiFqi5Gs)
 
 ## Objetivo
 
